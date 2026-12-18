@@ -129993,9 +129993,9 @@ o=A.aI(o.c,l,l,l,l,l,l,l)
 q.push(new A.a9o(n,m,o))}return A.mL(l,A.cu(A.b([A.oh(!0,new A.LW(q,r.f,s.ga6q(),B.aj7,l),!0,!1,B.a6,!0,!0),B.aum,A.cR(r,1)],t.p),B.H,B.t,B.J,0,l),l,l)},
 $S:783}
 A.bim.prototype={
-$1(a){var s=null,r=t.yo,q=A.b([A.acZ(A.b([A.pM(new A.bic(),"/",B.eP)],r)),A.acZ(A.b([A.pM(new A.bid(),"/todos",B.eP)],r)),A.acZ(A.b([A.pM(new A.bie(),"/notes",A.b([A.pM(new A.bif(),"edit",B.eP)],r))],r)),A.acZ(A.b([A.pM(new A.big(),"/calendar",B.eP)],r)),A.acZ(A.b([A.pM(new A.bih(),"/assistant",B.eP)],r))],t.uP)
-r=A.b([new A.up(s,new A.bii(),s,A.bUH(),q,new A.bx(s,t.al),!0,s,A.bLs(q),s,s),A.pM(new A.bij(),"/settings",B.eP),A.pM(new A.bik(),"/account",B.eP),A.pM(new A.bil(),"/teach",B.eP)],r)
-return A.bHo(!1,s,s,s,s,"/",s,s,s,!1,s,!0,s,!1,new A.ai0(new A.aQy(r,A.bUI(),5,s)))},
+$1(a){var s="/assistant",r=null,q=t.yo,p=A.b([A.acZ(A.b([A.pM(new A.bic(),"/",B.eP)],q)),A.acZ(A.b([A.pM(new A.bid(),"/todos",B.eP)],q)),A.acZ(A.b([A.pM(new A.bie(),"/notes",A.b([A.pM(new A.bif(),"edit",B.eP)],q))],q)),A.acZ(A.b([A.pM(new A.big(),"/calendar",B.eP)],q)),A.acZ(A.b([A.pM(new A.bih(),s,B.eP)],q))],t.uP)
+q=A.b([new A.up(r,new A.bii(),r,A.bUH(),p,new A.bx(r,t.al),!0,r,A.bLs(p),r,r),A.pM(new A.bij(),"/settings",B.eP),A.pM(new A.bik(),"/account",B.eP),A.pM(new A.bil(),"/teach",B.eP)],q)
+return A.bHo(!1,r,r,r,r,s,r,r,r,!1,r,!0,r,!1,new A.ai0(new A.aQy(q,A.bUI(),5,r)))},
 $S:784}
 A.bii.prototype={
 $3(a,b,c){return new A.w0(c,null)},
@@ -133623,7 +133623,7 @@ break
 default:q="\u5df2\u767b\u5165\uff0c\u8cc7\u6599\u6703\u81ea\u52d5\u540c\u6b65"
 break}o.push(A.je(!1,r,r,r,!0,r,r,r,!0,r,B.a9q,r,r,r,r,new A.aTg(a),!1,r,r,r,r,r,A.aI(q,r,r,r,r,r,r,r),r,B.a_c,B.ng,r))
 o.push(B.eL)
-o.push(A.je(!1,r,r,r,!0,r,r,r,!0,r,B.a96,r,r,r,r,r,!1,r,r,r,r,r,A.aI("0.16.0\uff08\u6559\u963f\u63aa\uff09\u30fb\u5efa\u7f6e 12/18-11:35",r,r,r,r,r,r,r),r,B.as6,r,r))
+o.push(A.je(!1,r,r,r,!0,r,r,r,!0,r,B.a96,r,r,r,r,r,!1,r,r,r,r,r,A.aI("0.17.0\uff08iPhone \u6253\u958b\u5c31\u662f\u963f\u63aa\uff09\u30fb\u5efa\u7f6e 12/18-11:57",r,r,r,r,r,r,r),r,B.as6,r,r))
 return A.mL(n,A.L4(A.b([new A.pm(A.ch(o,B.bq,B.t,B.J,0,B.Q),760,r)],s),r),r,r)}}
 A.aTc.prototype={
 $1(a){return this.a.cp($.bjj().gnT(),t.vl).js(a.gY(a))},

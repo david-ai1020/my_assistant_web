@@ -1,11 +1,11 @@
 {
-    "name": "個人助理",
-    "short_name": "個人助理",
+    "name": "阿措 個人助理",
+    "short_name": "阿措",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#FFFFFF",
-    "theme_color": "#3F51B5",
-    "description": "個人助理：待辦、筆記、行事曆與 AI 助理",
+    "background_color": "#1E3A5F",
+    "theme_color": "#1E3A5F",
+    "description": "阿措：David 的專屬個人助理（待辦、筆記、行事曆與 AI 對話）",
     "lang": "zh-Hant-TW",
     "prefer_related_applications": false,
     "icons": [
